@@ -1,6 +1,13 @@
 ---
 name: fyx-mission-refresh
+slug: fyx-mission-refresh
+version: 1.0.0
+displayName: 使命刷新器·战略觉醒
 description: 当团队或公司增长停滞、陷在旧战略里，用来刷新“使命”让新战略冒出来。本质是破界创新，前接 fyx-hidden-assumption。
+summary: 增长停滞、战略失灵时，刷新组织使命让新战略自然涌现。
+tags: [使命, 愿景, 战略刷新, 组织使命, 第二曲线, 增长停滞, 战略重构, 北极星, 价值观, 破界, 定位, 转型升级]
+homepage: https://github.com/Dillon-Xue/fyx-mission-refresh
+license: MIT
 ---
 
 # 组织使命刷新
